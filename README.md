@@ -1,1 +1,0 @@
-# Parmak-mous-
